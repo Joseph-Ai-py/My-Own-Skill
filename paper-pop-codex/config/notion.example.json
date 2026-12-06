@@ -1,0 +1,25 @@
+{
+  "approved_root_page_ids": [],
+  "read_page_ids": [],
+  "write_data_source_ids": [],
+  "mapping": {
+    "research": {
+      "data_source_id": "",
+      "unique_property": "",
+      "fields": {},
+      "agent_owned_properties": []
+    },
+    "content": {
+      "data_source_id": "",
+      "unique_property": "",
+      "fields": {},
+      "agent_owned_properties": []
+    },
+    "performance": {
+      "data_source_id": "",
+      "unique_property": "",
+      "fields": {},
+      "agent_owned_properties": []
+    }
+  }
+}

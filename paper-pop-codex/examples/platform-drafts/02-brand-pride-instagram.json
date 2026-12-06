@@ -1,0 +1,79 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fcomm.2026.1883865",
+      "title": "Pride-driven brand advocacy in sustainable marketing",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1883865/full",
+      "published": "2026-07-29",
+      "access": "full_text",
+      "study_design": "survey",
+      "update_status": "unknown",
+      "coverage": "Abstract; 2.5 Methodology; 2.7 Participant profile"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fcomm.2026.1883865",
+      "locator": "Abstract; 2.5",
+      "text": "연구진은 브랜드를 사용해 본 362명의 온라인 설문을 구조방정식으로 분석했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fcomm.2026.1883865",
+      "locator": "Abstract",
+      "text": "브랜드 진정성과 자발적 지지의 직접 관계는 유의하지 않았지만 자부심을 경유하는 간접 관계는 관찰됐다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fcomm.2026.1883865",
+      "locator": "2.5; 2.7",
+      "text": "편의표집과 횡단면 설문이므로 원인과 결과를 확정하거나 전체 소비자로 일반화할 수 없다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "좋아하는 브랜드를 왜 추천할까요?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    },
+    {
+      "text": "삼백육십이 명의 설문에서는 브랜드 진정성과 자발적 지지 사이에 자부심을 경유하는 간접 관계가 관찰됐습니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "하지만 단면 설문이라 원인은 확정할 수 없습니다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "고객에게 추천할 이유를 물어보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fcomm.2026.1883865",
+  "limitations_copy": "편의표집과 횡단면 설문이므로 원인과 결과를 확정하거나 전체 소비자로 일반화할 수 없다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

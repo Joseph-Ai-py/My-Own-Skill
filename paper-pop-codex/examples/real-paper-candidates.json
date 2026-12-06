@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-06",
+  "status": "CANDIDATES_ONLY",
+  "note": "Publisher discovery snippets or abstract only; no full-text/retrection clearance or publication approval. Do not treat as complete UAT.",
+  "papers": [
+    {
+      "doi": "10.1057/s41262-026-00451-1",
+      "url": "https://link.springer.com/article/10.1057/s41262-026-00451-1",
+      "title": "Passion or profit? The differential effects of brand motive attribution and brand extension authenticity on perceptions of human- vs. AI-designed products",
+      "topic": "AI 디자인과 브랜드 동기",
+      "access": "metadata_only",
+      "update_status": "unknown"
+    },
+    {
+      "doi": "10.1186/s43093-026-00999-z",
+      "url": "https://link.springer.com/article/10.1186/s43093-026-00999-z",
+      "title": "Psychology of packaging: an exploratory study of sustainability, economic value, emotional branding and consumer well-being",
+      "published": "2026-09-16",
+      "topic": "지속가능 포장",
+      "access": "metadata_only",
+      "update_status": "unknown"
+    },
+    {
+      "doi": "10.1016/j.actpsy.2026.107431",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.107431",
+      "title": "Influence mechanisms of blind box packaging design on consumption decisions from a multidimensional perspective",
+      "topic": "블라인드 박스",
+      "access": "metadata_only",
+      "update_status": "unknown"
+    },
+    {
+      "doi": "10.3390/jtaer21110399",
+      "url": "https://www.mdpi.com/0718-1876/21/11/399",
+      "title": "Opening Mechanisms and Visual Configurations in Cosmetic E-Commerce Packaging: Effects on Purchase Intention",
+      "topic": "화장품 이커머스 포장",
+      "access": "metadata_only",
+      "update_status": "unknown"
+    },
+    {
+      "doi": "10.1057/s41599-026-08281-x",
+      "url": "https://www.nature.com/articles/s41599-026-08281-x",
+      "title": "Visual elements in food packaging and consumer choice: a moderated mediation analysis of consumer satisfaction in the tea market",
+      "published": "2026-08-07",
+      "topic": "차 제품 패키지",
+      "access": "abstract_only",
+      "update_status": "unknown",
+      "notes": "Publisher's early unedited manuscript notice; survey collected March 2024, not a current trend measure."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "title": "Bridging cultural gaps through consumption",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1841619/full",
+      "published": "2026-05-29",
+      "access": "full_text",
+      "study_design": "survey",
+      "update_status": "unknown",
+      "coverage": "Abstract; 4.2 Table 8; 4.3; Abstract limitations; supplemental older study"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Methods",
+      "text": "중국에서 공부하는 유학생의 유효 설문 450건을 구조방정식으로 분석했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract; 4.2 Table 8",
+      "text": "제품·서비스 가치, 문화 적응 및 구매 의향 사이에 여러 통계적 관련 경로가 보고됐다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Conclusion; publication date",
+      "text": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "낯선 나라에서 쇼핑하면 어떤 일이 생길까요?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    },
+    {
+      "text": "중국 유학생 사백오십 명의 설문에서는 제품 가치와 문화 적응, 구매 의향의 관련 경로가 보고됐습니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "단면 설문이므로 모든 유학생에게 적용할 수 없습니다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "외국 고객이 이해하기 쉬운 경험을 고민해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fpsyg.2026.1841619",
+  "limitations_copy": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

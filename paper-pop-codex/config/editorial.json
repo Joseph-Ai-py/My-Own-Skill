@@ -1,0 +1,34 @@
+{
+  "brand": "PAPER POP",
+  "language": "ko",
+  "topics": [
+    "브랜드 전략",
+    "소비 심리",
+    "소비 트렌드",
+    "디자인 과학",
+    "문화",
+    "AI 마케팅"
+  ],
+  "voice": "일상의 질문으로 시작하고 쉬운 한국어로 설명한다. 과장하지 않는다.",
+  "colors": {
+    "paper": "#F2F0E7",
+    "ink": "#171717",
+    "pop": "#D9F650"
+  },
+  "formats": {
+    "carousel": {
+      "slides": 8,
+      "width": 1080,
+      "height": 1350
+    },
+    "reel": {
+      "seconds": 30
+    },
+    "shorts": {
+      "seconds": 45
+    },
+    "long": {
+      "seconds": 420
+    }
+  }
+}

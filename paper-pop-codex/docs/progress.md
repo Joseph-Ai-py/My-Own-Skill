@@ -1,0 +1,4 @@
+# Development checkpoint — 2026-12-06
+Baseline b7e4691a87332cd8c48ec5a378b4e5e0c6e2069f; CI runs 47618417285 and 47618426696 successful. PR #2 open/draft.
+STEP 01: add resume.py checkpoint integrity inspection and estimated budget preflight, five tests. Run python resume.py inspect before resuming; python resume.py preflight 28000 before AI work. Exit 2 means save and stop. Stage names: discover, review, brief, scripts, assets, qa, sync. This is an advisory estimate, not a measured Codex quota or automatic enforcement. CI result for this change pending at commit time.
+Next: STEP 02 scoped Notion sync protocol with deterministic duplicate/conflict tests; actual Codex OAuth and approved mappings still unverified. STEP 03–08 remain incomplete. No main changes, no publishing, no paid API.

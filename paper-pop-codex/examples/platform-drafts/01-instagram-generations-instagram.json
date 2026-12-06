@@ -1,0 +1,79 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fcomm.2026.1853345",
+      "title": "Brands find me — Generations X, Y, and Z",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1853345/full",
+      "published": "2026-07-31",
+      "access": "full_text",
+      "study_design": "survey",
+      "update_status": "unknown",
+      "coverage": "Abstract; 3.1–3.2; 4 Results; 6 Limitations"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fcomm.2026.1853345",
+      "locator": "Abstract; 3.1–3.2",
+      "text": "미국에서 브랜드를 팔로우하는 인스타그램 이용자 802명의 2024년 6월 설문.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fcomm.2026.1853345",
+      "locator": "4 Results, H2–H4; Abstract",
+      "text": "이 표본에서는 Z세대의 여러 브랜드 참여 동기가 Y세대보다 높았다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fcomm.2026.1853345",
+      "locator": "6 Limitations",
+      "text": "횡단면 자기보고 자료이며 세대 차이 효과가 작고 미국 특정 표본이다. 2026년 현재 변화로 해석할 수 없다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "Z세대는 브랜드에 더 적극적일까?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    },
+    {
+      "text": "미국 인스타그램 이용자 팔백이 명의 설문에서는 Z세대의 여러 참여 동기가 Y세대보다 높았습니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "다만 이 자료는 이천이십사 년 조사이고 세대 차이는 작았습니다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "나이보다 고객의 실제 관심을 확인해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fcomm.2026.1853345",
+  "limitations_copy": "횡단면 자기보고 자료이며 세대 차이 효과가 작고 미국 특정 표본이다. 2026년 현재 변화로 해석할 수 없다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

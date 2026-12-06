@@ -1,0 +1,91 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "title": "Bridging cultural gaps through consumption",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1841619/full",
+      "published": "2026-05-29",
+      "access": "full_text",
+      "study_design": "survey",
+      "update_status": "unknown",
+      "coverage": "Abstract; 4.2 Table 8; 4.3; Abstract limitations; supplemental older study"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Methods",
+      "text": "중국에서 공부하는 유학생의 유효 설문 450건을 구조방정식으로 분석했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract; 4.2 Table 8",
+      "text": "제품·서비스 가치, 문화 적응 및 구매 의향 사이에 여러 통계적 관련 경로가 보고됐다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Conclusion; publication date",
+      "text": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "해외에서 물건을 고르는 경험도 문화 적응일까요?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    },
+    {
+      "text": "중국에서 공부하는 유학생 사백오십 명의 유효 응답을 분석한 연구입니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "제품과 서비스 가치, 문화 적응과 구매 의향 사이에 통계적 관련 경로가 보고됐습니다.",
+      "claim_ids": [
+        "C2"
+      ]
+    },
+    {
+      "text": "표본의 대표성에는 한계가 있고 실제 구매 행동을 증명한 연구도 아닙니다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "편집자 질문입니다. 낯선 제품을 고를 때 어떤 정보가 가장 필요할까요?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "explicitly labeled editorial question"
+    },
+    {
+      "text": "국제 고객이 제품과 서비스를 이해하기 쉬운지 확인해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fpsyg.2026.1841619",
+  "limitations_copy": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

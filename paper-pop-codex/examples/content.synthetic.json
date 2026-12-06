@@ -1,0 +1,73 @@
+{
+  "status": "DRAFT",
+  "synthetic": true,
+  "sources": [
+    {
+      "doi": "10.1234/example",
+      "access": "metadata_only",
+      "update_status": "unknown",
+      "study_design": "survey"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.1234/example",
+      "locator": "synthetic fixture",
+      "text": "가상 연구 설명",
+      "kind": "result",
+      "causal_level": "association"
+    }
+  ],
+  "public_items": [
+    {
+      "text": "질문: 우리는 어떤 브랜드를 고를까?",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "가상 상황: 두 제품을 비교해 봅니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "가상 연구 질문입니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "연구 방법 자리표시자입니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "핵심 결과 자리표시자입니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "적용 가능성 자리표시자입니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "한계: 가상 예시로 실제 연구가 아닙니다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "출처: 실제 논문 확인 필요",
+      "claim_ids": [
+        "C1"
+      ]
+    }
+  ],
+  "citation_copy": "SYNTHETIC — 게시 금지"
+}

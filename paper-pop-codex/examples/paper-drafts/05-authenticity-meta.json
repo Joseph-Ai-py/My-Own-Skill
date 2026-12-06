@@ -1,0 +1,102 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.1007/s11747-026-01222-9",
+      "title": "Authenticity in marketing: A conceptual model and meta-analysis",
+      "url": "https://link.springer.com/article/10.1007/s11747-026-01222-9",
+      "published": "2026-11-12",
+      "access": "abstract_only",
+      "study_design": "meta_analysis",
+      "update_status": "unknown",
+      "coverage": "Publisher search excerpt, abstract; full text open failed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.1007/s11747-026-01222-9",
+      "locator": "Publisher search excerpt, Abstract",
+      "text": "초록에 따르면 406개의 독립 표본, 고객 173577명의 연구를 종합했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.1007/s11747-026-01222-9",
+      "locator": "Publisher search excerpt, Abstract",
+      "text": "초록은 사실, 이상, 자기 정체성과의 일치에 기반한 진정성 개념을 함께 다루는 모형을 제안한다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.1007/s11747-026-01222-9",
+      "locator": "Editorial access limitation, 2026-12-06",
+      "text": "원문 효과크기와 연구별 편향·한계는 아직 확인하지 못했다. 인과관계를 단정하지 않는다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "진정성 있는 브랜드라는 말, 정확히 무슨 뜻일까?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question"
+    },
+    {
+      "text": "가상 상황: 광고 문구는 멋있지만 실제 경험이 다를 때를 떠올려 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "labeled hypothetical"
+    },
+    {
+      "text": "이번 연구의 질문을 살펴봅니다. 진정성 있는 브랜드라는 말, 정확히 무슨 뜻일까?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question"
+    },
+    {
+      "text": "초록에 따르면 406개의 독립 표본, 고객 173577명의 연구를 종합했다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "초록은 사실, 이상, 자기 정체성과의 일치에 기반한 진정성 개념을 함께 다루는 모형을 제안한다.",
+      "claim_ids": [
+        "C2"
+      ]
+    },
+    {
+      "text": "편집자 제안: 브랜드가 말하는 가치와 고객의 경험이 일치하는지 확인해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial suggestion"
+    },
+    {
+      "text": "원문 효과크기와 연구별 편향·한계는 아직 확인하지 못했다. 인과관계를 단정하지 않는다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "출처: 10.1007/s11747-026-01222-9 / 편집 검수 전 초안",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "source label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.1007/s11747-026-01222-9",
+  "limitations_copy": "원문 효과크기와 연구별 편향·한계는 아직 확인하지 못했다. 인과관계를 단정하지 않는다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "lite",
+  "weekly_papers": 1,
+  "max_candidates": 10,
+  "max_full_text_reviews": 1,
+  "max_ai_revision_rounds": 1,
+  "target_tokens_per_paper": 28000,
+  "paid_api_allowed": false,
+  "parallel_agents": false,
+  "auto_publish": false
+}

@@ -1,0 +1,42 @@
+name: PAPER POP alpha tests
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['paper-pop-codex/**', '.github/workflows/paper-pop-tests.yml']
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: paper-pop-codex
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk espeak-ng
+      - run: python -m pip install -r requirements-render.txt
+      - run: python -m unittest discover -s tests -v
+        env:
+          PAPER_POP_FONT: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
+      - run: python engine.py validate examples/content.synthetic.json
+      - run: python production.py examples/content.synthetic.json workspace/ig --platform instagram --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc --video --seconds 2
+      - run: python production.py examples/content.synthetic.json workspace/yt --platform youtube --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc --video --seconds 2
+      - run: python uat_drafts.py --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc --out workspace/paper-draft-uat
+      - run: python platform_uat.py --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc --out workspace/platform-uat
+      - run: python build_packages.py --out workspace/dist
+      - run: python build_plugins.py --out workspace/plugins
+      - run: python usage.py doctor
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: paper-pop-synthetic-media-and-bundles
+          path: |
+            paper-pop-codex/workspace/ig/
+            paper-pop-codex/workspace/yt/
+            paper-pop-codex/workspace/dist/
+            paper-pop-codex/workspace/paper-draft-uat/
+            paper-pop-codex/workspace/platform-uat/
+            paper-pop-codex/workspace/plugins/

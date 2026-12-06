@@ -1,0 +1,102 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "title": "Bridging cultural gaps through consumption",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1841619/full",
+      "published": "2026-05-29",
+      "access": "full_text",
+      "study_design": "survey",
+      "update_status": "unknown",
+      "coverage": "Abstract; 4.2 Table 8; 4.3; Abstract limitations; supplemental older study"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Methods",
+      "text": "중국에서 공부하는 유학생의 유효 설문 450건을 구조방정식으로 분석했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract; 4.2 Table 8",
+      "text": "제품·서비스 가치, 문화 적응 및 구매 의향 사이에 여러 통계적 관련 경로가 보고됐다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fpsyg.2026.1841619",
+      "locator": "Abstract, Conclusion; publication date",
+      "text": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "낯선 나라에서 물건을 사는 경험도 적응의 일부일까?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question"
+    },
+    {
+      "text": "가상 상황: 처음 방문한 나라에서 익숙하지 않은 쇼핑 방식을 만났다고 상상해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "labeled hypothetical"
+    },
+    {
+      "text": "이번 연구의 질문을 살펴봅니다. 낯선 나라에서 물건을 사는 경험도 적응의 일부일까?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question"
+    },
+    {
+      "text": "중국에서 공부하는 유학생의 유효 설문 450건을 구조방정식으로 분석했다.",
+      "claim_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "제품·서비스 가치, 문화 적응 및 구매 의향 사이에 여러 통계적 관련 경로가 보고됐다.",
+      "claim_ids": [
+        "C2"
+      ]
+    },
+    {
+      "text": "편집자 제안: 국제 고객이 제품을 이해하고 비교하기 쉬운지 확인해 보세요.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial suggestion"
+    },
+    {
+      "text": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "출처: 10.3389/fpsyg.2026.1841619 / 편집 검수 전 초안",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "source label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fpsyg.2026.1841619",
+  "limitations_copy": "단면 조사이며 표본 대표성 한계가 있다. 180일 우선 탐색 창 밖의 보충 연구로 분류한다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}

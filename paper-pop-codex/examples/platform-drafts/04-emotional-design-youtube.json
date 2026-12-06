@@ -1,0 +1,85 @@
+{
+  "status": "DRAFT",
+  "synthetic": false,
+  "sources": [
+    {
+      "doi": "10.3389/fcomm.2026.1893894",
+      "title": "Emotional design and advertising: a systematic review",
+      "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1893894/full",
+      "published": null,
+      "access": "abstract_only",
+      "study_design": "systematic_review",
+      "update_status": "unknown",
+      "coverage": "Publisher search excerpt only; exact publication date and body unavailable"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "doi": "10.3389/fcomm.2026.1893894",
+      "locator": "Publisher search excerpt, Methods",
+      "text": "검색 결과에 노출된 초록에 따르면 최근 10년의 관련 연구 66편을 종합했다.",
+      "kind": "result",
+      "causal_level": "descriptive",
+      "verified": false
+    },
+    {
+      "id": "C2",
+      "doi": "10.3389/fcomm.2026.1893894",
+      "locator": "Publisher search excerpt, Results",
+      "text": "초록은 감각적 디자인과 사용 경험, 이야기 등이 소비자의 다양한 정서·반응과 관련될 수 있다고 보고한다.",
+      "kind": "result",
+      "causal_level": "association",
+      "verified": false
+    },
+    {
+      "id": "C3",
+      "doi": "10.3389/fcomm.2026.1893894",
+      "locator": "Editorial access limitation, 2026-12-06",
+      "text": "본문·검색 기준·개별 연구의 품질을 확인하지 못했다. 게시용으로 사용하면 안 된다.",
+      "kind": "interpretation",
+      "causal_level": "descriptive",
+      "verified": false
+    }
+  ],
+  "public_items": [
+    {
+      "text": "물건을 좋아하게 만드는 건 색깔뿐일까요?",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    },
+    {
+      "text": "공개된 초록에 따르면 감정 디자인 관련 연구 육십육 편을 종합한 논문이 있습니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "감각적인 요소와 사용 경험, 스토리 등이 소비자 반응과 관련될 수 있다고 정리합니다.",
+      "claim_ids": [
+        "C2"
+      ]
+    },
+    {
+      "text": "하지만 원문과 연구 선정 기준은 아직 확인하지 못했습니다. 결과를 확정해서 소개할 수 없습니다.",
+      "claim_ids": [
+        "C3"
+      ]
+    },
+    {
+      "text": "이 콘텐츠는 원문 검수 전 초안입니다.",
+      "claim_ids": [],
+      "nonfactual": true,
+      "nonfactual_reason": "editorial question or suggestion/draft label"
+    }
+  ],
+  "citation_copy": "검수 전 초안 / DOI 10.3389/fcomm.2026.1893894",
+  "limitations_copy": "본문·검색 기준·개별 연구의 품질을 확인하지 못했다. 게시용으로 사용하면 안 된다.",
+  "qa": {
+    "source_verified": false,
+    "copyright_checked": false,
+    "copy_matches_evidence": false
+  }
+}
